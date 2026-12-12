@@ -1,1 +1,3 @@
-assets/manifest.csv
+filename,keywords,source_url
+# Add one row per image. Example:
+# vice-city-night.jpg,"vice city, skyline, night, city","https://www.rockstargames.com/VI/media"
